@@ -1,0 +1,93 @@
+Connector 已在執行中。請雙擊系統列的圖示。|Connector is running. Double-click its tray icon.|起動中です。トレイのアイコンをダブルクリックしてください。
+無法開啟獨立資料夾，請檢查檔案與權限。|Cannot open the data folder. Check permissions.|データフォルダーを開けません。権限をご確認ください。
+正在檢查 Untapped 日誌…|Checking Untapped logs…|Untapped のログを確認中…
+暫停讀取|Pause|一時停止
+繼續讀取|Resume|再開
+已暫停，保留現有紀錄|Paused. Records retained.|一時停止中。記録は保持されます。
+重新檢查|Refresh|再読み込み
+開啟資料夾|Open folder|フォルダー
+縮至系統列|Hide to tray|トレイに格納
+結束|Exit|終了
+開啟 Connector|Open Connector|Connector を開く
+等待對局資料|Waiting for a duel|対戦待ち
+回合數|Turns|ターン数
+硬幣|Coin toss|コイントス
+順序未知|Order unknown|順番不明
+起手五張|Opening hand|初手
+資料不足|Incomplete|データ不足
+第六張|Sixth card|6枚目
+未觀察到|Not observed|未確認
+對手公開卡|Revealed by opponent|相手の公開カード
+尚無資料|No data yet|データなし
+Untapped 監聽已停止，請檢查 Companion 更新|Tracking stopped. Check Companion for updates.|読み取り停止中。Companion の更新をご確認ください。
+日誌可讀|Log available|ログ読み取り可
+最近寫入|Last update|最終更新
+獨立紀錄|Saved|保存済み
+日誌內|In log|ログ内
+已略過回放等|Skipped (incl. replays)|リプレイなどを除外
+找不到日誌，請啟動 Untapped Companion 並開啟 Master Duel。|Log not found. Start Untapped Companion and Master Duel.|ログが見つかりません。Untapped Companion と Master Duel を起動してください。
+讀取或儲存失敗，稍後重試|Read or save failed. Retrying later.|読み込みまたは保存に失敗。後で再試行します。
+授權失敗，請確認程式版本與帳號權限|Access denied. Check version and account.|認証失敗。バージョンとアカウントを確認してください。
+請求過於頻繁，請稍後再試|Too many requests. Try later.|リクエスト過多。後でお試しください。
+服務回應錯誤 HTTP|Service error HTTP|サーバーエラー HTTP
+連線逾時，請稍後再試|Connection timed out. Try later.|タイムアウト。後でお試しください。
+找不到伺服器，請檢查網路或 DNS|Server not found. Check network or DNS.|サーバー不明。回線または DNS を確認してください。
+憑證驗證失敗，請檢查電腦日期與時間|Certificate error. Check system clock.|証明書エラー。日時を確認してください。
+安全連線失敗，請確認 Windows 支援 TLS 1.2|Secure connection failed. Check TLS 1.2.|接続失敗。TLS 1.2 を確認してください。
+網路連線失敗|Network error|ネットワークエラー
+裝置授權存取失敗，請核對網站配對狀態|Device access failed. Check pairing online.|端末認証失敗。サイトの連携状態を確認してください。
+無法處理回應，請在網站核對配對狀態|Invalid response. Check pairing online.|応答エラー。サイトで連携状態を確認してください。
+配對碼無效或已過期，請重新產生。|Invalid or expired code. Generate a new one.|無効または期限切れです。コードを再発行してください。
+已配對，僅傳送配對後開始的新對局。|Paired. Only new games will be sent.|連携完了。今後の対戦のみ送信します。
+已解除配對|Unpaired|連携を解除しました
+已停止比對|Matching off|照合停止
+等待比對|Waiting to match|照合待ち
+已啟用|Enabled|有効
+已比對 |Matched |照合済み 
+ 場| games| 戦
+等待網站紀錄|Waiting for site|サイトの記録待ち
+授權已失效，已停止同步|Authorization expired. Sync stopped.|認証期限切れ。同期を停止しました。
+收件匣已滿，請先到網頁確認對局|Inbox full. Review games online.|受信箱が満杯です。サイトで対戦を確認してください。
+比對失敗，稍後重試|Retrying match later|後で再照合
+資料或時間異常，未傳送 |Invalid data or time. Skipped |データまたは時刻の異常で未送信 
+已傳送 |Sent |送信済み 
+已配對，等待新結算|Paired. Waiting for results|連携済み・結果待ち
+名稱：|Names · |対戦相手・
+回放不完整或早於配對，未送出|Incomplete replay or played before pairing. Not sent.|リプレイが不完全または連携前のため未送信です。
+配對已失效|Pairing expired|連携期限切れ
+回放已送到獨立清單，未計分|Replay sent separately. Not counted.|リプレイを別途送信。集計対象外です。
+已有相同事件，未重複送出|Already recorded. Not sent again.|記録済みのため再送しません。
+回放未送出，請檢查資料|Replay not sent. Check the data.|リプレイ未送信。データを確認してください。
+未配對  ·  只在本機保存|Not paired · Local only|未連携・端末のみに保存
+傳送最近回放|Send latest replay|直近のリプレイを送信
+對手名稱設定|Opponent names|対戦相手名の設定
+配對裝置|Pair device|端末を連携
+解除配對|Unpair|連携解除
+已保存配對|Pairing saved|連携済み
+無法讀取裝置授權，已停止同步|Device access unavailable. Sync stopped.|端末認証を読み取れません。同期を停止しました。
+請先配對並等待同步完成|Pair first and wait for sync.|先に連携し、同期完了までお待ちください。
+貼上自己的 Untapped Master Duel 公開個人頁網址。網址僅加密保存在本機。每分鐘比對配對後最近兩天的對局，只將符合的對手名稱送到測試帳號。清空並儲存即可關閉。|Paste your public Untapped Master Duel profile URL. It stays encrypted on this PC. Every minute we check paired games from the last two days and send matched names to your test account. Clear and save to disable.|自分の Untapped Master Duel 公開プロフィール URL を入力してください。URL はこの PC にのみ暗号化して保存します。連携後の直近2日分を毎分照合し、一致した相手名のみテストアカウントに送ります。空欄で保存すると停止します。
+儲存|Save|保存
+請使用 ygom.untapped.gg 的個人資料頁網址|Use a profile URL from ygom.untapped.gg|ygom.untapped.gg のプロフィール URL を入力してください
+設定未儲存|Settings not saved|設定を保存できませんでした
+稍後重試|Retrying later|後で再試行
+日誌中沒有回放|No replay in log|ログにリプレイがありません
+將 |Send replay from |リプレイ 
+ 播放的回放、起手及事件傳給 | with hand and events to | の初手とイベントを次のアカウントに送信しますか？
+？不會自動計分。|? It will not count automatically.|（自動集計されません）
+解除配對並停止此裝置上傳？|Unpair and stop uploads from this device?|連携を解除してこの端末からの送信を停止しますか？
+裝置配對|Pair device|端末連携
+請在 duelnote 網頁登入自己的測試帳號，按 Connector 產生配對碼並貼上。請勿使用他人提供的配對碼。|Sign in to your own duelnote test account and paste the code from Connector. Never use someone else's code.|自分の duelnote テストアカウントで Connector の連携コードを発行し、貼り付けてください。他人のコードは使用しないでください。
+同意並配對|Agree and pair|同意して連携
+請貼上完整配對碼|Paste the full pairing code|連携コードをすべて貼り付けてください
+正在配對…|Pairing…|連携中…
+未結算|Pending|未決着
+勝|Win|勝ち
+負|Loss|負け
+平手|Draw|引き分け
+先手|First|先攻
+後手|Second|後攻
+正|Won|表
+反|Lost|裏
+每 5 秒檢查日誌。關閉視窗會結束程式，縮至系統列可繼續記錄。|Checks every 5 seconds. Close to exit or hide to tray to keep recording.|5秒ごとに確認します。閉じると終了し、トレイに格納すると記録を続けます。
+配對後傳送 Companion 狀態、日誌更新時間、新對局的主牌與額外牌表、手牌、公開卡、動作和時間。回放需手動傳送，原始日誌不上傳。|Pairing sends Companion status, log update time and new duel data including both decks, hand, revealed cards, actions and times. Replays are manual. Raw logs stay local.|連携後は Companion の状態、ログ更新時刻、新しい対戦のメイン・EX デッキ、手札、公開カード、操作と時刻を送信します。リプレイは手動送信です。生ログは送信しません。

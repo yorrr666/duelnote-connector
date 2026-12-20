@@ -1,0 +1,1 @@
+partial class App { const string Current="0.5.0"; }

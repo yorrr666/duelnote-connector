@@ -1,0 +1,33 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="duelnote Connector" Manufacturer="duelnote" Scope="perUser"
+           Version="$(var.Version)" ProductCode="$(var.Product)"
+           UpgradeCode="2E806F2E-2B57-4B80-B7C4-34EEF3896E13">
+    <MajorUpgrade Schedule="afterInstallInitialize"
+      DowngradeErrorMessage="A newer duelnote Connector is installed. Please use the newer version."/>
+    <MediaTemplate EmbedCab="yes" CompressionLevel="high"/>
+    <Icon Id="Connector.ico" SourceFile="app.ico"/>
+    <Property Id="ARPPRODUCTICON" Value="Connector.ico"/>
+    <Property Id="ARPURLINFOABOUT" Value="https://duelnote.pages.dev/"/>
+    <StandardDirectory Id="LocalAppDataFolder">
+      <Directory Id="ProgramsDir" Name="Programs">
+        <Directory Id="INSTALLDIR" Name="duelnote Connector">
+          <Component Id="Connector" Guid="1E97AF94-A586-4881-B429-CE39E68C111E">
+            <File Id="ConnectorExe" Name="duelnote-Connector.exe" Source="$(var.Payload)">
+              <Shortcut Id="Start" Directory="ProgramMenuFolder" Name="duelnote Connector"
+                        WorkingDirectory="INSTALLDIR" Icon="Connector.ico"/>
+            </File>
+            <File Id="Guide" Name="QuickStart.txt" Source="QuickStart.txt">
+              <Shortcut Id="Help" Directory="ProgramMenuFolder" Name="duelnote Connector - Quick Start"
+                        WorkingDirectory="INSTALLDIR"/>
+            </File>
+            <RegistryValue Root="HKCU" Key="Software\duelnote\ConnectorMSI" Name="Version"
+                           Type="string" Value="$(var.Version)" KeyPath="yes"/>
+            <RemoveFolder Id="Cleanup" Directory="INSTALLDIR" On="uninstall"/>
+          </Component>
+        </Directory>
+      </Directory>
+    </StandardDirectory>
+    <Feature Id="Main"><ComponentRef Id="Connector"/></Feature>
+  </Package>
+</Wix>
+

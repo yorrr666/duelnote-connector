@@ -1,0 +1,7 @@
+build/
+*.exe
+*.msi
+*.zip
+*.bin
+*.log
+Endpoint.cs

@@ -1,0 +1,51 @@
+duelnote Connector    |    Windows x64    |    繁體中文 / English / 日本語
+https://duelnote.pages.dev/
+
+繁體中文
+
+安裝前
+這是未簽章的邀請測試版。只使用管理員提供的檔案，核對 SHA256。若 Windows 阻擋，請聯絡管理員，請勿關閉安全防護。
+需先安裝 Untapped.gg Companion。Connector 會讀取其日誌，配對後上傳裝置狀態、新對局的時間、牌表、手牌、公開卡與事件。原始日誌留在電腦。
+
+已經配對過？
+先在系統列結束舊版，使用同一 Windows 帳號執行 MSI。安裝後從開始功能表開啟 duelnote Connector。選「連線診斷」，若 Supabase 顯示 OK，無須重新配對。重新配對會更新收錄起點並重設自動確認。不要再開舊版或讓其他記錄器同步到同一帳號。
+
+首次使用
+1. 雙擊 MSI 安裝，再從開始功能表開啟 duelnote Connector。安裝不會自動啟動程式。
+2. 在電腦網頁登入獲邀的測試帳號，切換「進階」→「資料連線」→「管理裝置」→「產生配對碼」。
+3. 在 Connector 按「配對裝置」，五分鐘內貼上自己的配對碼。請勿分享。
+4. 開啟 Companion 和 Master Duel，按「連線診斷」。查看日誌和 Supabase。尚無日誌時先進入遊戲。
+5. 配對後新開一局實戰，結算後看「傳送管理」及網頁的「待確認對局」。開啟自動確認時請先查歷史對局，避免手動重複登記。縮至系統列可繼續記錄，關閉視窗會結束。
+
+移除
+結束程式後在 Windows「已安裝的應用程式」移除 duelnote Connector。移除會保留配對、對局及設定。共用電腦請先在網頁「管理裝置」撤銷授權。舊免安裝版與早期 Preview / Beta 需另外管理。
+
+English
+
+Unsigned invitation-only test build. Verify the administrator's SHA256. If blocked, contact the administrator. Keep security protections on.
+Install Untapped.gg Companion separately. After pairing, Connector reads its local logs and sends device status, new match times, decks, hands, public cards and events. Raw logs stay local.
+
+Upgrading? Exit the old tray app first. Run the MSI under the same Windows account. Open duelnote Connector from Start and select Diagnostics. If Supabase shows OK, keep the pairing. Pairing again resets the collection start time and auto-confirm. Do not run another sync source for this account.
+
+1. Run the MSI. Launch duelnote Connector manually from Start.
+2. Sign in on the desktop site with an invited account. Choose Advanced → Sync & devices → Manage devices → Create pairing code.
+3. Select Pair device and paste your own private code within five minutes.
+4. Launch Companion and Master Duel. Check Diagnostics for log access and Supabase status.
+5. Start a new live match after pairing. After it ends check Delivery queue and Inbox. If auto-confirm is on, check history before entering anything manually. Hide to tray to keep recording. Closing exits.
+
+Exit and uninstall via Windows Installed apps. Pairing, games and settings remain. On shared PCs revoke access under Manage devices first. Portable, Preview and Beta copies are separate.
+
+日本語
+
+招待制の未署名テスト版です。管理者から受け取った SHA256 を照合してください。ブロックされた場合は保護を無効にせず管理者にご相談ください。
+Untapped.gg Companion が別途必要です。連携後はログを読み取り、端末状態、新しい対戦の日時、デッキ、手札、公開カード、イベントを送信します。生ログは端末に残ります。
+
+更新時はトレイの旧版を終了し、同じ Windows ユーザーで MSI を実行してください。スタートから duelnote Connector を開き「接続診断」で Supabase が OK なら再連携は不要です。再連携すると収集開始時刻と自動確定がリセットされます。同じアカウントに別の記録ツールから同期しないでください。
+
+1. MSI を実行し、スタートから duelnote Connector を開きます。自動起動はしません。
+2. パソコンのサイトで招待アカウントにログインし、Advanced →「データ連携」→「端末管理」→「連携コード発行」を選びます。
+3. 「端末を連携」を押し、5分以内に自分のコードを貼り付けます。他人には渡さないでください。
+4. Companion と Master Duel を起動し「接続診断」でログと Supabase を確認します。
+5. 連携後に新しい対戦を開始し、終了後に「送信管理」と「未確定の対戦」を確認します。自動確定が有効なら手動入力の前に履歴を確認してください。トレイに格納すると記録を続け、閉じると終了します。
+
+終了後に Windows の「インストールされているアプリ」から削除できます。連携情報、対戦、設定は残ります。共有 PC では先に端末管理で認証を取り消してください。旧ポータブル版と Preview / Beta は別管理です。
